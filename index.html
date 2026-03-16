@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>买柯馨的个人主页</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Microsoft Yahei", sans-serif;
+        }
+        body {
+            background-color: #f5f5f5;
+            line-height: 1.6;
+        }
+        .navbar {
+            background-color: #0d47a1;
+            color: white;
+            padding: 12px 20px;
+            display: flex;
+            gap: 20px;
+        }
+        .navbar a {
+            color: white;
+            text-decoration: none;
+        }
+        .container {
+            max-width: 900px;
+            margin: 30px auto;
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .profile {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+        .profile img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+        .info h1 {
+            font-size: 28px;
+            margin-bottom: 5px;
+        }
+        .info p {
+            color: #666;
+            font-size: 16px;
+        }
+        h2 {
+            color: #0d47a1;
+            margin: 25px 0 15px;
+            padding-left: 10px;
+            border-left: 4px solid #0d47a1;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 20px;
+        }
+        table td {
+            padding: 10px;
+            border-bottom: 1px solid #eee;
+        }
+        table td:first-child {
+            font-weight: bold;
+            width: 20%;
+        }
+    </style>
+</head>
+<body>
+    <div class="navbar">
+        <a href="#">欢迎来到我的主页</a>
+        <a href="#">关于我</a>
+    </div>
+    <div class="container">
+        <div class="profile">
+            <img src="avatar.jpg" alt="头像">
+            <div class="info">
+                <h1>买柯馨</h1>
+                <p>资源利用与植物保护·羽毛球爱好者</p>
+            </div>
+        </div>
+
+        <h2>基本信息</h2>
+        <table>
+            <tr><td>学号</td><td>2025303120066</td></tr>
+            <tr><td>电话</td><td>18139656858</td></tr>
+            <tr><td>城市</td><td>湖北省武汉市</td></tr>
+            <tr><td>专业</td><td>资源利用与植物保护</td></tr>
+            <tr><td>年龄</td><td>22岁</td></tr>
+            <tr><td>邮箱</td><td>2063385699@qq.com</td></tr>
+            <tr><td>学校</td><td>华中农业大学</td></tr>
+            <tr><td>学历</td><td>本科</td></tr>
+        </table>
+
+        <h2>报考信息</h2>
+        <ul>
+            <li>报考院校：华中农业大学</li>
+            <li>报考专业：资源利用与植物保护</li>
+            <li>研究方向：盐碱地改良 </li>
+        </ul>
+    </div>
+</body>
+</html>
